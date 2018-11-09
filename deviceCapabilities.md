@@ -7,7 +7,7 @@ _source: [deviceCapabilities.js line 18](https://github.com/svijaykoushik/device
 ancestor: Device
 
 ### Public Properties
-[`android`](#android:-boolean) [`androidBrowser`](#androidBrowser:-boolean) [`canvas`](#canvas:-boolean) `chrome` `chromeMobile` `desktop` `edge` `edgeMobile` `fireFox` `fireFoxMobile` `gamepad`  `ie` `ieMobile` `iOS` `kindle` `linux` `localStorage` `mac` `mobile` `opera` `safari` `silk` `touch` `webOS` `windows` `windowsPhone`  
+[`android`](#android:-boolean) [`androidBrowser`](#androidBrowser:-boolean) `blackberry` [`canvas`](#canvas:-boolean) `chrome` `chromeMobile` `desktop` `edge` `edgeMobile` `fireFox` `fireFoxMobile` `gamepad`  `ie` `ieMobile` `iOS` `kindle` `linux` `localStorage` `mac` `mobile` `opera` `safari` `silk` `touch` `webOS` `windows` `windowsPhone`  
 #### android: _boolean_
 
 is device running android?
@@ -18,11 +18,16 @@ _source: [deviceCapabilities.js line 68](https://github.com/svijaykoushik/device
 
 #### androidBrowser: _boolean_
 
-is the browser default andorid browser?
+is the browser default Andorid browser?
 
 This property is set to true when the client browser is the default android stock browser.
 
 _source: [deviceCapabilities.js line 143](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L143)_
+
+#### blackberry: _boolean_
+is the device running blackberry?
+
+This property is set to true if the device is running BlackBerry operating system.
 
 #### canvas: _boolean_
 
@@ -126,3 +131,85 @@ is device running linux?
 This property is set to true if the device is running linux operating system.
 
 _source: [deviceCapabilities.js line 53](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L53)_
+
+..............
+  
+#### localStorage: _boolean_
+
+does the browser support local storage API?
+
+This property is set to true if the client browser supports local storage API.
+
+_source: [deviceCapabilities.js line 153](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L153)_
+  
+#### mac: _boolean_
+
+is device running mac?
+
+This property is set to true if the device is running apple mac operating system.
+
+_source: [deviceCapabilities.js line 58](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L58)_
+  
+#### mobile: _boolean_
+
+is device a mobile device?
+
+This property is set to true if the device is a mobile phone or a tablet.
+
+_source: [deviceCapabilities.js line 43](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L43)_
+  
+#### opera: _boolean_
+
+is the browser opera?
+
+This property is set to true if the client browser is Opera.
+
+_source: [deviceCapabilities.js line 103](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L103)_
+  
+#### silk: _boolean_
+
+is the browser Amazon Silk?
+
+This property is set to true if the client browser is Amazon Silk.
+
+_source: [deviceCapabilities.js line 148](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L148)_
+  
+#### safari: _boolean_
+
+is the browser Safari?
+
+This property is set to true if the client browser is Apple's Safari.
+
+_source: [deviceCapabilities.js line 108](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L108)_
+  
+#### touch: _boolean_
+
+does the browser support touch?
+
+This property is set to true if the client browser supports touch API.
+
+_source: [deviceCapabilities.js line 28](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L28)_
+  
+#### webOS: _boolean_
+
+is device running webOS?
+
+This property is set to true if the device is running webOS operating system.
+
+_source: [deviceCapabilities.js line 78](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L78)_
+  
+#### windows: _boolean_
+
+is device running windows?
+
+This property is set to true if the device is running Microsoft's windows operating system.
+
+_source: [deviceCapabilities.js line 48](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L48)_
+  
+#### windowsPhone: _boolean_
+
+is device running windowsPhone?
+
+This property is set to true if the device is running Microsoft's Windows Phone operating system.
+
+_source: [deviceCapabilities.js line 63](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L63)_
