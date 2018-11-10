@@ -2,7 +2,7 @@
 Identifies the device's capabilities.
 _source: [deviceCapabilities.js line 18](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L18)_
 
-ancestor: [Device](Device.md)
+ancestor: [Device](https://github.com/svijaykoushik/device-capabilities.js/wiki/Device)
 ## Constructor
 `deviceCapabilities()`
 
@@ -141,8 +141,6 @@ is device running linux?
 This property is set to `true` if the device is running linux operating system.
 
 _source: [deviceCapabilities.js line 53](https://github.com/svijaykoushik/device-capabilities.js/blob/09805fdf616ece5c4ea2cfa76030e09ffb32f797/src/deviceCapabilities.js#L53)_
-
-..............
   
 #### localStorage: _boolean_
 

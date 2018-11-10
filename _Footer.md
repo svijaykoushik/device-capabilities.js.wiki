@@ -1,6 +1,4 @@
 
-***
-
 author: https://svijaykoushik.github.io/ 
 
 twitter: [@VijaykoushikS](https://twitter.com/VijaykoushikS/) 
