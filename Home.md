@@ -55,13 +55,10 @@ Detectable Platforms are:
 ### Feature Detection
 The library has the ability to detect the following api features supported by the browser and the device.
 
-1. HTML5 Local storage
-2. HTML5 Canvas
+1. HTML5 Local storage API
+2. HTML5 Canvas API
 3. Touch sensor API
-4. Geolocation sensor API
-5. Motion sensor API
-6. Orientation sensor API
-7. Ambient light sensor API
+4. Game pad API
 
 ## Usage
 First, Download the device-capabilites.js library and include it in the html file
